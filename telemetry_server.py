@@ -129,7 +129,7 @@ async def unload_model(data: dict):
     
     try:
         async with httpx.AsyncClient() as client:
-            response = await client.post(
+            await client.post(
                 f"{OLLAMA_BASE_URL}/api/generate",
                 json={"model": model_name, "keep_alive": 0},
                 timeout=10.0
