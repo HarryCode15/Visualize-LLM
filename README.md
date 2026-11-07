@@ -43,7 +43,7 @@ Designed & Built with ⚡ by **Harry**.
 LLM-Visualizer/
 │
 ├── telemetry_server.py         # FastAPI WebSocket & Ollama proxy backend
-├── test_ws.py                  # Standalone WebSocket connection test script
+├── test.py                  # Standalone WebSocket connection test script
 ├── venv/                       # Python virtual environment
 │
 └── frontend/                   # React + Vite frontend application
